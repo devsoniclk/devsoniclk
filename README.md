@@ -28,10 +28,10 @@
 
 ### ⚓ Flagship Open-Source Fleets
 
-| **[`mcp-guard`](https://github.com/devsoniclk/mcp-guard)** | **MCP Policy Firewall** | Zero-dependency Python policy firewall for MCP tool calls, prompt-injection signals, secret redaction, and audit logging. |
 
 | Repository | Focus | Capabilities |
 | :--- | :--- | :--- |
+| **[`mcp-guard`](https://github.com/devsoniclk/mcp-guard)** | **MCP Policy Firewall** | Zero-dependency Python policy firewall for MCP tool calls, prompt-injection signals, secret redaction, and audit logging. |
 | **[`rollback`](https://github.com/devsoniclk/rollback)** | **Agent Tool Rollback Engine** | Transactional filesystem & state rollback engine for autonomous AI coding agents — <2ms micro-checkpoints, atomic reverts, and unified diff inspection. |
 | **[`solana-tx-lens`](https://github.com/devsoniclk/solana-tx-lens)** | **Solana Simulation Inspector** | Headless transaction simulation inspector, recursive CPI tree visualizer, and Anchor custom error decoder for Solana. |
 | **[`agent-witness`](https://github.com/devsoniclk/agent-witness)** | **Cryptographic Action Attestation** | RFC 6962 Merkle Action Trees & verifiable `.witness` audit receipts for autonomous AI agents, verified on-chain via Solidity. |
