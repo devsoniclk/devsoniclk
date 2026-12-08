@@ -28,6 +28,8 @@
 
 ### ⚓ Flagship Open-Source Fleets
 
+| **[`mcp-guard`](https://github.com/devsoniclk/mcp-guard)** | **MCP Policy Firewall** | Zero-dependency Python policy firewall for MCP tool calls, prompt-injection signals, secret redaction, and audit logging. |
+
 | Repository | Focus | Capabilities |
 | :--- | :--- | :--- |
 | **[`rollback`](https://github.com/devsoniclk/rollback)** | **Agent Tool Rollback Engine** | Transactional filesystem & state rollback engine for autonomous AI coding agents — <2ms micro-checkpoints, atomic reverts, and unified diff inspection. |
