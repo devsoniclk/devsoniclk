@@ -10,43 +10,38 @@
 
 <br>
 
-<img src="assets/gomu-stats.svg" alt="power level" width="100%">
+<img src="assets/gomu-stats.svg" alt="profile numbers" width="100%">
 
 <br>
 
-<img src="assets/telemetry.svg" alt="contributions" width="100%">
+<img src="assets/telemetry.svg" alt="contributions by month" width="100%">
 
 <br>
 
-<img src="assets/status.svg" alt="ship log" width="100%">
+<img src="assets/status.svg" alt="at a glance" width="100%">
 
 <br>
 
-<img src="assets/manifest.svg" alt="fleet roster" width="100%">
+<img src="assets/manifest.svg" alt="what I maintain" width="100%">
 
 </div>
 
-### ⚓ Flagship Open-Source Fleets
+### What I build
 
+Security and reliability tooling for AI agents, mostly Python. Ten repositories with passing test suites, and each README starts with a command that works.
 
-| Repository | Focus | Capabilities |
-| :--- | :--- | :--- |
-| **[`mcp-guard`](https://github.com/devsoniclk/mcp-guard)** | **MCP Policy Firewall** | Zero-dependency Python policy firewall for MCP tool calls, prompt-injection signals, secret redaction, and audit logging. |
-| **[`rollback`](https://github.com/devsoniclk/rollback)** | **Agent Tool Rollback Engine** | Transactional filesystem & state rollback engine for autonomous AI coding agents — <2ms micro-checkpoints, atomic reverts, and unified diff inspection. |
-| **[`solana-tx-lens`](https://github.com/devsoniclk/solana-tx-lens)** | **Solana Simulation Inspector** | Headless transaction simulation inspector, recursive CPI tree visualizer, and Anchor custom error decoder for Solana. |
-| **[`agent-witness`](https://github.com/devsoniclk/agent-witness)** | **Cryptographic Action Attestation** | RFC 6962 Merkle Action Trees & verifiable `.witness` audit receipts for autonomous AI agents, verified on-chain via Solidity. |
-| **[`agent-canary`](https://github.com/devsoniclk/agent-canary)** | **Zero-Knowledge Canaries** | Cryptographic honeytokens and taint tripwires for autonomous AI agents — zero false-positive prompt injection detection. |
-| **[`polymarket-depth`](https://github.com/devsoniclk/polymarket-depth)** | **CLOB Depth & Arbitrage** | Real-time L2/L3 orderbook depth reconstructor and cross-outcome probability arbitrage scanner for Polymarket. |
-| **[`solana-jito-core`](https://github.com/devsoniclk/solana-jito-core)** | **Jito MEV Bundler SDK** | Lightweight Python SDK for building, simulating, and broadcasting sandwich-proof atomic transaction bundles. |
-| **[`mcp-shield`](https://github.com/devsoniclk/mcp-shield)** | **MCP Security Gateway** | Real-time scanner for prompt injection, secret exfiltration, and unauthorized tool calls across Model Context Protocol servers. |
-| **[`tripwire`](https://github.com/devsoniclk/tripwire)** | **Agent Cost Circuit Breaker** | Prevents runaway autonomous loops and token budget burn before cloud bill shock. |
-| **[`jev-polymarket-executor`](https://github.com/devsoniclk/jev-polymarket-executor)** | **Polymarket CLOB Engine** | Automated probability mispricing detection, orderbook streaming, and paper/live trading execution. |
-| **[`crashpad`](https://github.com/devsoniclk/crashpad)** | **DeFi Safety Rails** | Pre-flight transaction simulation, MEV sandwich guard, and dynamic slippage bounds for Web3 agents. |
-| **[`hydra`](https://github.com/devsoniclk/hydra)** | **x402 Payment Router** | Self-hostable HTTP-402 payment facilitator & multi-failover routing gateway for agent microtransactions. |
-| **[`cerberus`](https://github.com/devsoniclk/cerberus)** | **Payment Firewall** | Blocks transaction hijacking, unauthorized spends, and wallet drainers before signing. |
-| **[`crucible`](https://github.com/devsoniclk/crucible)** | **Continuous Agent Evals** | Captures real production agent failures and automatically compiles regression test suites. |
-| **[`jev-hyperliquid`](https://github.com/devsoniclk/jev-hyperliquid)** | **Hyperliquid L1 Engine** | Sub-second WebSocket orderbook streaming, limit/market execution, and position liquidation risk manager. |
-| **[`cognitive-automaton-bench`](https://github.com/devsoniclk/cognitive-automaton-bench)** | **Cognition Benchmark** | Benchmarking emergent cognition and self-replicating behavior in LLMs inspired by Conway's Game of Life. |
+| Repository | What it does |
+| :--- | :--- |
+| **[agent-witness](https://github.com/devsoniclk/agent-witness)** | Merkle action trees and `.witness` audit receipts for agent actions. Python, Rust, Solidity. |
+| **[solana-tx-lens](https://github.com/devsoniclk/solana-tx-lens)** | Simulates a Solana transaction, prints the CPI tree, decodes Anchor errors. CLI: `sol-lens`. |
+| **[rollback](https://github.com/devsoniclk/rollback)** | Checkpoints and reverts the filesystem writes an agent makes, with diff and replay. |
+| **[mcp-shield](https://github.com/devsoniclk/mcp-shield)** | Scans MCP servers for prompt injection and secret exfiltration. |
+| **[tripwire](https://github.com/devsoniclk/tripwire)** | Stops a runaway agent loop before it burns the token budget. |
+| **[crucible](https://github.com/devsoniclk/crucible)** | Turns production agent failures into regression tests. CLI: `postmortem`. |
+| **[mcp-guard](https://github.com/devsoniclk/mcp-guard)** | Policy firewall between an agent and an MCP server: allow/deny, secret redaction, injection detection, audit log. No dependencies. |
+| **[cerberus](https://github.com/devsoniclk/cerberus)** | x402 payment firewall: blocks unauthorised spends before signing. |
+| **[crashpad](https://github.com/devsoniclk/crashpad)** | Simulate-before-execute checks for DeFi transactions: slippage and MEV exposure. |
+| **[hydra](https://github.com/devsoniclk/hydra)** | x402 facilitator with multi-facilitator failover. |
 
 <div align="center">
 
