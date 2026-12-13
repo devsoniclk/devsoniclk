@@ -28,20 +28,18 @@
 
 ### What I build
 
-Security and reliability tooling for AI agents, mostly Python. Ten repositories with passing test suites, and each README starts with a command that works.
+Security and reliability tooling for AI agents, mostly Python. Each repository below has a passing test suite, and its README starts with a command that works.
 
-| Repository | What it does |
-| :--- | :--- |
-| **[agent-witness](https://github.com/devsoniclk/agent-witness)** | Merkle action trees and `.witness` audit receipts for agent actions. Python, Rust, Solidity. |
-| **[solana-tx-lens](https://github.com/devsoniclk/solana-tx-lens)** | Simulates a Solana transaction, prints the CPI tree, decodes Anchor errors. CLI: `sol-lens`. |
-| **[rollback](https://github.com/devsoniclk/rollback)** | Checkpoints and reverts the filesystem writes an agent makes, with diff and replay. |
-| **[mcp-shield](https://github.com/devsoniclk/mcp-shield)** | Scans MCP servers for prompt injection and secret exfiltration. |
-| **[tripwire](https://github.com/devsoniclk/tripwire)** | Stops a runaway agent loop before it burns the token budget. |
-| **[crucible](https://github.com/devsoniclk/crucible)** | Turns production agent failures into regression tests. CLI: `postmortem`. |
-| **[mcp-guard](https://github.com/devsoniclk/mcp-guard)** | Policy firewall between an agent and an MCP server: allow/deny, secret redaction, injection detection, audit log. No dependencies. |
-| **[cerberus](https://github.com/devsoniclk/cerberus)** | x402 payment firewall: blocks unauthorised spends before signing. |
-| **[crashpad](https://github.com/devsoniclk/crashpad)** | Simulate-before-execute checks for DeFi transactions: slippage and MEV exposure. |
-| **[hydra](https://github.com/devsoniclk/hydra)** | x402 facilitator with multi-facilitator failover. |
+- **[agent-witness](https://github.com/devsoniclk/agent-witness)**: Merkle action trees and `.witness` audit receipts for agent actions.
+- **[solana-tx-lens](https://github.com/devsoniclk/solana-tx-lens)**: Simulates a Solana transaction, prints the CPI tree, decodes Anchor errors. CLI: `sol-lens`.
+- **[rollback](https://github.com/devsoniclk/rollback)**: Checkpoints and reverts the filesystem writes an agent makes, with diff and replay.
+- **[mcp-shield](https://github.com/devsoniclk/mcp-shield)**: Scans MCP servers for prompt injection and secret exfiltration.
+- **[tripwire](https://github.com/devsoniclk/tripwire)**: Stops a runaway agent loop before it burns the token budget.
+- **[crucible](https://github.com/devsoniclk/crucible)**: Turns production agent failures into regression tests. CLI: `postmortem`.
+- **[mcp-guard](https://github.com/devsoniclk/mcp-guard)**: Policy firewall between an agent and an MCP server: allow/deny, secret redaction, injection detection, audit log. No dependencies.
+- **[cerberus](https://github.com/devsoniclk/cerberus)**: x402 payment firewall: blocks unauthorised spends before signing.
+- **[crashpad](https://github.com/devsoniclk/crashpad)**: Simulate-before-execute checks for DeFi transactions: slippage and MEV exposure.
+- **[hydra](https://github.com/devsoniclk/hydra)**: x402 facilitator with multi-facilitator failover.
 
 <div align="center">
 

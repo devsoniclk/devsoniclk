@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Regenerate the profile panels.
 
-The repository table in README.md is the single source of truth for which
-projects the profile lists. Every count on the page is derived from that table
+The repository list in README.md is the single source of truth for which
+projects the profile lists. Every count on the page is derived from that list
 or from the GitHub API, so the panels cannot drift away from the page.
 """
 import json
@@ -20,8 +20,8 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 ROW = re.compile(
-    r"^\|\s*\*\*\[`?([A-Za-z0-9_.-]+)`?\]\(https://github\.com/devsoniclk/\1\)\*\*\s*"
-    r"\|\s*(.+?)\s*\|\s*$",
+    r"^[-*]\s+\*\*\[`?([A-Za-z0-9_.-]+)`?\]\(https://github\.com/devsoniclk/\1\)\*\*"
+    r"\s*:?\s*(.+?)\s*$",
     re.MULTILINE,
 )
 
@@ -63,12 +63,12 @@ def rest(path):
 
 
 def listed_repos():
-    """Every row of the README table, in order, as (name, description)."""
+    """Every repository line in README.md, in order, as (name, description)."""
     with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as fh:
         text = fh.read()
     rows = ROW.findall(text)
     if not rows:
-        raise SystemExit("README.md has no repository rows; refusing to write panels")
+        raise SystemExit("README.md lists no repositories; refusing to write panels")
     out = []
     for name, desc in rows:
         desc = desc.replace("`", "")
