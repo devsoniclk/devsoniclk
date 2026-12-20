@@ -28,7 +28,7 @@
 
 ### What I build
 
-Security and reliability tooling for AI agents, mostly Python. Each repository below has a passing test suite, and its README starts with a command that works.
+Security and reliability tooling for AI agents, mostly Python.
 
 - **[agent-witness](https://github.com/devsoniclk/agent-witness)**: Merkle action trees and `.witness` audit receipts for agent actions.
 - **[solana-tx-lens](https://github.com/devsoniclk/solana-tx-lens)**: Simulates a Solana transaction, prints the CPI tree, decodes Anchor errors. CLI: `sol-lens`.
@@ -41,11 +41,22 @@ Security and reliability tooling for AI agents, mostly Python. Each repository b
 - **[crashpad](https://github.com/devsoniclk/crashpad)**: Simulate-before-execute checks for DeFi transactions: slippage and MEV exposure.
 - **[hydra](https://github.com/devsoniclk/hydra)**: x402 facilitator with multi-facilitator failover.
 
+### Merged upstream
+
+Changes I landed in other people's projects.
+
+- **[google/go-github](https://github.com/google/go-github)**: Accepts an HTTP-date in `Retry-After`; models the missing ruleset and branch rule types.
+- **[ansible/ansible](https://github.com/ansible/ansible)**: Detects `installp` on AIX at `/usr/sbin/installp` in `pkg_mgr`.
+- **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: Six merges: Chen's theorem and the 246 bounded-gap theorem, Iwaniec's almost-prime result, Gaschütz's theorem, the Erdős 935 case, `numPrimeDivisors`, `gompertzConstant`.
+- **[wso2/fhir-server](https://github.com/wso2/fhir-server)**: Case-insensitive `Content-Type` and `_summary` matching.
+- **[NPC-Worldwide/npcpy](https://github.com/NPC-Worldwide/npcpy)**: Refuses a base model named by an untrusted adapter config.
+- **[jtalk22/slack-mcp-server](https://github.com/jtalk22/slack-mcp-server)**: Marks a full-conversation export truncated at `max_messages`.
+
 <div align="center">
 
 <br>
 
-*⭐ Star any repository you find useful to bookmark it | Follow [@devsoniclk](https://github.com/devsoniclk) for weekly production tools & infrastructure releases.*
+*⭐ Star any repository you find useful to bookmark it | Follow [@devsoniclk](https://github.com/devsoniclk) for production tools & infrastructure releases.*
 
 <br>
 
