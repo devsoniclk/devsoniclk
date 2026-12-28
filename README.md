@@ -51,6 +51,7 @@ Selected contributions accepted by upstream maintainers.
 | **WSO2** | [fhir-server](https://github.com/wso2/fhir-server), [integration-store](https://github.com/wso2/integration-store) | FHIR validation, search indexing and integration documentation |
 | **Google** | [go-github](https://github.com/google/go-github) | GitHub API client reliability and ruleset support |
 | **Salesforce** | [design-system-react](https://github.com/salesforce/design-system-react) | Accessible design system components |
+| **GovTech Singapore** | [sgds-web-component](https://github.com/GovTechSG/sgds-web-component) | Design system component reliability |
 | **JetBrains** | [markdown](https://github.com/JetBrains/markdown) | Markdown parsing and HTML rendering |
 | **Red Hat** | [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) | Language server capability handling |
 | **Ansible** | [ansible](https://github.com/ansible/ansible) | Platform detection and filter documentation |
@@ -63,6 +64,7 @@ Selected contributions accepted by upstream maintainers.
 **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**
 
 - [#11172](https://github.com/google-deepmind/formal-conjectures/pull/11172) · docs(Paper/EisenbudGreenHarris): record the claimed characteristic-zero case
+- [#10953](https://github.com/google-deepmind/formal-conjectures/pull/10953) · feat(ForMathlib): add primitive sets in a commutative monoid
 - [#10957](https://github.com/google-deepmind/formal-conjectures/pull/10957) · feat(ForMathlib): move OrdinalGraphRamsey into the ordinal partition relations
 - [#10904](https://github.com/google-deepmind/formal-conjectures/pull/10904) · feat(ErdosProblems/367): record that abc implies part (i)
 - [#10671](https://github.com/google-deepmind/formal-conjectures/pull/10671) · feat(ErdosProblems/935): record that abc implies parts (i) and (iii)
@@ -100,6 +102,10 @@ Selected contributions accepted by upstream maintainers.
 **[salesforce/design-system-react](https://github.com/salesforce/design-system-react)**
 
 - [#3397](https://github.com/salesforce/design-system-react/pull/3397) · fix(slider): keep a caller aria-describedby alongside the error message
+
+**[GovTechSG/sgds-web-component](https://github.com/GovTechSG/sgds-web-component)**
+
+- [#1005](https://github.com/GovTechSG/sgds-web-component/pull/1005) · fix(Tooltip): ignore a stale bubble ref after computePosition resolves
 
 **[JetBrains/markdown](https://github.com/JetBrains/markdown)**
 
@@ -205,6 +211,7 @@ Selected contributions accepted by upstream maintainers.
 
 **[pygments/pygments](https://github.com/pygments/pygments)**
 
+- [#3650](https://github.com/pygments/pygments/pull/3650) · CSS: allow escapes in identifiers
 - [#3651](https://github.com/pygments/pygments/pull/3651) · HTML: lex a bare '&lt;' as text, not an error
 
 **[Samyrrrrrr990/openleads](https://github.com/Samyrrrrrr990/openleads)**
