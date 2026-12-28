@@ -63,6 +63,7 @@ Selected contributions accepted by upstream maintainers.
 
 **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**
 
+- [#11173](https://github.com/google-deepmind/formal-conjectures/pull/11173) · docs(Wikipedia/SerreMultiplicityConjectures): record the claimed positivity result
 - [#11172](https://github.com/google-deepmind/formal-conjectures/pull/11172) · docs(Paper/EisenbudGreenHarris): record the claimed characteristic-zero case
 - [#10953](https://github.com/google-deepmind/formal-conjectures/pull/10953) · feat(ForMathlib): add primitive sets in a commutative monoid
 - [#10957](https://github.com/google-deepmind/formal-conjectures/pull/10957) · feat(ForMathlib): move OrdinalGraphRamsey into the ordinal partition relations
