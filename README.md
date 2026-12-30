@@ -107,6 +107,7 @@ Selected contributions accepted by upstream maintainers.
 **[GovTechSG/sgds-web-component](https://github.com/GovTechSG/sgds-web-component)**
 
 - [#1005](https://github.com/GovTechSG/sgds-web-component/pull/1005) · fix(Tooltip): ignore a stale bubble ref after computePosition resolves
+- [#1008](https://github.com/GovTechSG/sgds-web-component/pull/1008) · fix(Select): keep focus on the control clicked when the menu closes
 
 **[JetBrains/markdown](https://github.com/JetBrains/markdown)**
 
