@@ -108,6 +108,7 @@ Selected contributions accepted by upstream maintainers.
 
 - [#1005](https://github.com/GovTechSG/sgds-web-component/pull/1005) · fix(Tooltip): ignore a stale bubble ref after computePosition resolves
 - [#1008](https://github.com/GovTechSG/sgds-web-component/pull/1008) · fix(Select): keep focus on the control clicked when the menu closes
+- [#1009](https://github.com/GovTechSG/sgds-web-component/pull/1009) · fix(AccordionItem): give the header button the id its region refers to
 
 **[JetBrains/markdown](https://github.com/JetBrains/markdown)**
 
