@@ -51,6 +51,7 @@ Selected contributions accepted by upstream maintainers.
 | **WSO2** | [fhir-server](https://github.com/wso2/fhir-server), [integration-store](https://github.com/wso2/integration-store) | FHIR validation, search indexing and integration documentation |
 | **Google** | [go-github](https://github.com/google/go-github) | GitHub API client reliability and ruleset support |
 | **Salesforce** | [design-system-react](https://github.com/salesforce/design-system-react) | Accessible design system components |
+| **Adobe** | [jsonschema2md](https://github.com/adobe/jsonschema2md) | JSON Schema documentation reliability |
 | **GovTech Singapore** | [sgds-web-component](https://github.com/GovTechSG/sgds-web-component) | Design system component reliability |
 | **JetBrains** | [markdown](https://github.com/JetBrains/markdown) | Markdown parsing and HTML rendering |
 | **Red Hat** | [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) | Language server capability handling |
@@ -103,6 +104,10 @@ Selected contributions accepted by upstream maintainers.
 **[salesforce/design-system-react](https://github.com/salesforce/design-system-react)**
 
 - [#3397](https://github.com/salesforce/design-system-react/pull/3397) · fix(slider): keep a caller aria-describedby alongside the error message
+
+**[adobe/jsonschema2md](https://github.com/adobe/jsonschema2md)**
+
+- [#849](https://github.com/adobe/jsonschema2md/pull/849) · fix: render enum values that are objects instead of throwing
 
 **[GovTechSG/sgds-web-component](https://github.com/GovTechSG/sgds-web-component)**
 
